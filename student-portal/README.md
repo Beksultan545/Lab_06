@@ -14,6 +14,7 @@ This project is a simple student portal built with React and React Router.
 - TypeScript
 
 
+
 ## Setup
 1. Clone the repository
 2. Run `npm install`
